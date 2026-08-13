@@ -1,0 +1,6 @@
+{
+  "name": "RBAC 后台管理系统",
+  "description": "基于 React、Tailwind CSS 与 TanStack Query 的响应式 RBAC 后台管理系统，包含数据图表、表单验证与权限控制。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
